@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "tripId": "coast-demo",
+  "title": "海風裡，跨個年",
+  "mode": "plan",
+  "locale": "zh-TW",
+  "timeZone": "Asia/Taipei",
+  "theme": "coast",
+  "members": [
+    {
+      "id": "p1",
+      "name": "阿晴"
+    },
+    {
+      "id": "p2",
+      "name": "小安"
+    },
+    {
+      "id": "p3",
+      "name": "小海"
+    }
+  ],
+  "groups": [],
+  "currencies": [
+    "TWD",
+    "USD"
+  ],
+  "tasks": [
+    {
+      "id": "pack",
+      "when": "eve",
+      "title": "把防風外套放進隨身包"
+    },
+    {
+      "id": "meet",
+      "when": "departure",
+      "title": "出門前確認集合地點"
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-12-31",
+      "title": "今年最後一段海岸線",
+      "events": [
+        {
+          "id": "harbor",
+          "period": "下午",
+          "title": "漁港散步",
+          "detail": "沿著防波堤走一段，找一張適合當作年末明信片的風景。"
+        }
+      ]
+    },
+    {
+      "date": "2028-01-01",
+      "title": "向新年說早安",
+      "events": [
+        {
+          "id": "sunrise",
+          "period": "清晨",
+          "time": "06:00",
+          "title": "旅店門口集合",
+          "detail": "一起走到沙灘，等第一道光。"
+        }
+      ]
+    },
+    {
+      "date": "2028-01-02",
+      "title": "把鹹味帶回家",
+      "events": [
+        {
+          "id": "market",
+          "period": "上午",
+          "title": "市場吃早午餐",
+          "detail": "三個人各挑一道，再一起分著吃。"
+        }
+      ]
+    }
+  ],
+  "voteOptions": [
+    {
+      "id": "morning-a",
+      "eventId": "market",
+      "title": "市場魚湯"
+    },
+    {
+      "id": "morning-b",
+      "eventId": "market",
+      "title": "港邊飯糰"
+    }
+  ]
+}

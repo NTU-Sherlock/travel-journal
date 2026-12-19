@@ -1,0 +1,12 @@
+{
+  "id": "coast",
+  "name": "海岸手帖",
+  "colors": {
+    "paper": "#FAFAF4",
+    "ink": "#162F3A",
+    "accent": "#13666F",
+    "highlight": "#FFE094"
+  },
+  "headingFont": "serif",
+  "stamp": "貝殼"
+}

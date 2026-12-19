@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {restaurantVotes} from '../worker/restaurant-votes.ts';
+const origin='https://example.test';
+const rows=new Map();
+const BUCKET={put:async(k,v)=>rows.set(k,v),list:async({prefix})=>({objects:[...rows.keys()].filter(k=>k.startsWith(prefix)).map(key=>({key}))}),get:async(k)=>rows.has(k)?{json:async()=>JSON.parse(rows.get(k))}:null};
+const env={BUCKET};
+const request=(user,choice,id='ito',opts={})=>new Request(origin+'/api/restaurant-votes',{method:choice?'POST':'GET',headers:{...(user?{'oai-authenticated-user-id':user,'oai-authenticated-user-email':'mia@example.invalid'}:{}),...(choice?{'origin':origin,'content-type':'application/json'}:{}),...opts},body:choice?JSON.stringify({id,choice}):undefined});
+test('signed in four people vote independently; revote does not duplicate and other identity is protected',async()=>{
+  assert.equal((await restaurantVotes(request(null),env)).status,401);
+  assert.equal((await restaurantVotes(request('a','yes','ito',{origin:'https://elsewhere.test'}),env)).status,403);
+  assert.equal((await restaurantVotes(request('a','yes','bogus'),env)).status,400);
+  await restaurantVotes(request('a','yes'),env);
+  await restaurantVotes(request('b','maybe'),env);
+  await restaurantVotes(request('c','no'),env);
+  await restaurantVotes(request('d','yes'),env);
+  let r=await (await restaurantVotes(request('a'),env)).json();
+  assert.deepEqual(r.totals.ito,{yes:2,maybe:1,no:1,mine:'yes'});
+  await restaurantVotes(request('a','maybe'),env);
+  r=await (await restaurantVotes(request('b'),env)).json();
+  assert.deepEqual(r.totals.ito,{yes:1,maybe:2,no:1,mine:'maybe'});
+  assert.equal(rows.size,4);
+  assert.equal(JSON.stringify(r).includes('mia@example.invalid'),false);
+  assert.equal((await restaurantVotes(request('z','yes','ito',{'oai-authenticated-user-email':'unlisted-identity'}),env)).status,401);
+});

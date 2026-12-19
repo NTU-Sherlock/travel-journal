@@ -1,0 +1,179 @@
+/* A small field guide for the days before departure. */
+.prep-hunt h2,.eve-section h2,.departure-section h2{font-family:var(--serif);font-weight:500;line-height:1.42;letter-spacing:.035em;font-size:clamp(2.2rem,4.3vw,4.25rem);margin:0}
+.prep-hunt{padding-top:86px;padding-bottom:105px;background:#eaece3}
+.prep-head{display:flex;justify-content:space-between;align-items:end;gap:35px}
+.prep-head h2{margin-bottom:20px}.prep-intro p{max-width:560px;color:#4f5e53;font:1.04rem/1.9 var(--serif);margin:0}
+.prep-counter{flex:0 0 200px;min-height:132px;background:#f8f5e9;border:1px solid #cad1c5;box-shadow:6px 7px 0 #ced8c9;display:flex;align-items:center;justify-content:center;flex-direction:column;transform:rotate(3deg);text-align:center;padding:14px}
+.counter-sun{color:var(--red);font-size:2rem;line-height:1}.prep-counter strong{font:500 1.2rem/1.5 var(--serif);margin-top:5px}
+.prep-progress{margin-top:49px;padding:18px 0 5px;border-top:1px solid #aebcaf}
+.progress-top{display:flex;justify-content:space-between;align-items:center;gap:15px}.progress-top span{font-size:.7rem;letter-spacing:.13em;color:#718075}.progress-top strong{font:600 .89rem var(--sans);color:var(--green)}
+.progress-track{height:9px;background:#d2dacd;margin:13px 0 9px;overflow:hidden;border-radius:99px}.progress-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#a88250,#b85545);transition:width .35s;border-radius:99px}.prep-progress p{font-size:.72rem;color:#758075;margin:0}
+.quest-source{display:inline-flex;min-height:36px;align-items:center;color:#9b543f;font-size:.76rem;border-bottom:1px solid #cb9788;margin:0 0 11px 52px;line-height:1.5}
+.quest-heading{display:flex;align-items:end;justify-content:space-between;gap:26px;margin:58px 0 21px}.quest-heading .section-label{margin-bottom:10px}.quest-heading h3{font:500 clamp(1.75rem,2.6vw,2.65rem)/1.4 var(--serif);margin:0}.quest-heading p{max-width:320px;color:#6d796e;font-size:.85rem;margin:0 0 4px}
+.prep-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.quest-group{background:#f7f5eb;border:1px solid #becabe;min-width:0}.quest-group[open]{box-shadow:5px 6px 0 #d1d9ce}.quest-group summary{display:flex;gap:17px;align-items:center;list-style:none;padding:17px 20px;cursor:pointer;min-height:78px}.quest-group summary::-webkit-details-marker{display:none}.group-index{color:var(--red);font:1.2rem Georgia,serif}.quest-group summary>span:nth-child(2){flex:1}.quest-group summary strong{font:500 1.25rem var(--serif);display:block}.quest-group summary small{font-size:.69rem;color:#7d8a7b}.group-arrow{color:var(--red);font-size:1.5rem;line-height:1;transition:transform .2s}.quest-group[open] .group-arrow{transform:rotate(45deg)}.quest-group ul{list-style:none;margin:0;padding:0 15px 15px;border-top:1px solid #d9e0d5}
+.quest{list-style:none;border-bottom:1px solid #dde3d9;padding:1px 0 2px}.quest:last-child{border-bottom:0}.quest-row{width:100%;border:0;background:transparent;text-align:left;color:var(--ink);display:flex;align-items:center;gap:13px;min-height:65px;padding:9px 6px}.quest-mark{flex:0 0 44px;width:44px;height:44px;border:1px solid #8fa798;padding:0;cursor:pointer;border-radius:50%;display:grid;place-items:center;color:var(--red);font-size:1.06rem}.is-done .quest-mark{background:var(--green3);border-color:var(--green3);color:#fff}.quest-text{flex:1;min-width:0}.quest-text strong{display:block;font-size:.91rem;font-weight:700;line-height:1.55}.quest-text small{display:block;color:#687a6d;font-size:.76rem;line-height:1.65;margin-top:3px}.is-done .quest-text strong{color:#718173}
+.eve-section{background:#18382f;color:#f5f0e5}.eve-section .section-wrap{padding-top:90px;padding-bottom:100px}.eve-section .section-label{color:#d99a7a}.eve-heading{display:flex;align-items:end;justify-content:space-between;gap:50px;margin-bottom:40px}.eve-heading h2{max-width:610px}.eve-heading p{max-width:380px;color:#d0d9cc;font:1.03rem/1.95 var(--serif);margin:0 0 4px}.packing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.packing-card{background:#f5f0e2;color:var(--ink);padding:29px 28px 24px;min-width:0}.packing-card.carry-card{background:#e6e7d7}.packing-card>span{display:block;color:var(--red);font-size:.68rem;letter-spacing:.16em;font-weight:700}.packing-card h3,.night-card h3{font:500 1.85rem/1.5 var(--serif);margin:9px 0 18px}.packing-card ul,.night-card ul{padding:0;margin:0;list-style:none}.packing-card .quest{border-color:#d5d9c9}.packing-card .quest-row{min-height:52px}.packing-note{border-top:1px solid #bdc8b9;margin:18px 0 0;padding-top:12px;color:#607162;font-size:.73rem;line-height:1.7}
+.night-card{margin-top:19px;border:1px solid #7d9782;padding:29px 32px;display:grid;grid-template-columns:330px 1fr;gap:35px}.night-card h3{color:#f7f0dd}.night-card .quest{border-color:#496a56}.night-card .quest-row{color:#f8f3e7}.night-card .quest-text small{color:#bdcdbc}.night-card .quest-mark{border-color:#91aa8e;color:#e6a78a}.night-card .is-done .quest-mark{background:#d79678;color:#15342c}.night-card .quest-source{color:#ecb19b}
+.departure-section{padding-top:100px;padding-bottom:110px}.departure-heading{display:flex;justify-content:space-between;align-items:end;gap:35px}.departure-heading p{max-width:430px;color:#657667;font:1.02rem/1.9 var(--serif);margin:0}.departure-list{margin:42px 0 0;padding:0;list-style:none;border-top:1px solid #bbc7b8}.departure-stop{display:grid;grid-template-columns:155px 1fr;gap:25px;border-bottom:1px solid #cbd5c9;padding:19px 0 22px}.stop-time{font:500 1.45rem/1.4 Georgia,var(--serif);color:var(--red);padding-top:4px}.departure-stop h3{font:500 1.32rem/1.45 var(--serif);margin:0 0 5px}.departure-stop p{font-size:.85rem;line-height:1.8;color:#627466;max-width:700px;margin:0 0 12px}.departure-stop button{border:1px solid #b7c8ba;background:transparent;color:#42634f;padding:5px 11px;font-size:.74rem;min-height:36px}.departure-stop button[aria-pressed="true"]{background:#dfeadd;border-color:#8ca992}.departure-end{display:flex;align-items:center;justify-content:space-between;margin-top:26px}.departure-end span{font:500 1.15rem var(--serif);color:#7c8b78}.departure-end button{border:0;background:var(--green);color:#fff;min-height:47px;padding:10px 18px;font-size:.84rem;font-weight:700}
+@media(max-width:800px){.prep-groups{grid-template-columns:1fr}.night-card{grid-template-columns:1fr;gap:10px}.prep-counter{flex-basis:180px}}
+@media(max-width:700px){
+  .prep-hunt{padding-top:64px;padding-bottom:75px}.prep-head{align-items:start;display:block}.prep-head h2{font-size:2.25rem}.prep-intro p{font-size:.96rem;line-height:1.85}.prep-counter{min-height:84px;width:100%;transform:none;box-shadow:5px 5px 0 #d0d9cc;margin-top:27px;flex-direction:row;gap:13px}.counter-sun{font-size:1.8rem}.prep-counter strong{font-size:1.06rem;margin:0}
+  .prep-progress{margin-top:34px}.progress-top span{font-size:.59rem;line-height:1.5}.progress-top strong{font-size:.77rem;white-space:nowrap}.prep-progress p{font-size:.68rem;line-height:1.65}
+  .quest-heading{display:block;margin-top:42px}.quest-heading h3{font-size:1.9rem}.quest-heading p{font-size:.79rem;margin-top:7px}.quest-group summary{padding:15px 16px;gap:11px;min-height:70px}.quest-group summary strong{font-size:1.12rem}.quest-group ul{padding:0 10px 10px}.quest-row{gap:10px;padding:10px 4px;align-items:flex-start}.quest-mark{margin-top:3px;flex-basis:44px;width:44px;height:44px}.quest-text strong{font-size:.88rem}.quest-text small{font-size:.74rem}.quest-source{margin-left:43px;font-size:.7rem}
+  .eve-section .section-wrap{padding-top:68px;padding-bottom:72px}.eve-heading{display:block;margin-bottom:25px}.eve-heading h2{font-size:2.3rem}.eve-heading p{font-size:.96rem;margin-top:18px}.packing-grid{grid-template-columns:1fr;gap:14px}.packing-card{padding:21px 18px}.packing-card h3,.night-card h3{font-size:1.55rem}.night-card{padding:22px 18px}.night-card .quest-row{align-items:flex-start}
+  .departure-section{padding-top:70px;padding-bottom:87px}.departure-heading{display:block}.departure-heading h2{font-size:2.25rem}.departure-heading p{font-size:.94rem;margin-top:18px}.departure-list{margin-top:28px}.departure-stop{grid-template-columns:75px 1fr;gap:12px;padding:18px 0 20px}.stop-time{font-size:.98rem;line-height:1.7}.departure-stop h3{font-size:1.08rem}.departure-stop p{font-size:.8rem}.departure-end span{font-size:.92rem}.departure-end button{font-size:.75rem;padding:8px 11px}
+}
+
+/* The last two chapters stay folded until their own dates. */
+.future-chapter{margin:0;max-width:none}
+.future-chapter>.future-summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:center;position:relative}
+.future-chapter>.future-summary::-webkit-details-marker{display:none}
+.future-chapter>.future-summary::marker{content:''}
+.future-chapter>.future-summary .section-label{grid-column:1/-1;margin:0 0 11px}
+.future-chapter>.future-summary h2{grid-column:1;grid-row:2;margin:0;font-size:clamp(1.8rem,3vw,3rem)}
+.future-deck{grid-column:1;grid-row:3;display:block;max-width:650px;font:1rem/1.85 var(--serif)}
+.future-status{grid-column:2;grid-row:2;align-self:end;display:inline-block;white-space:nowrap;border:1px solid currentColor;padding:4px 11px;font-size:.73rem;letter-spacing:.05em}
+.future-plus{grid-column:2;grid-row:3;justify-self:end;display:grid;place-items:center;width:39px;height:39px;border:1px solid currentColor;border-radius:50%;font-size:1.55rem;line-height:1;transition:transform .2s}
+.future-chapter[open] .future-plus{transform:rotate(45deg)}
+.future-chapter.eve-section .future-summary.section-wrap{padding:48px 48px 42px}
+.future-chapter.eve-section .future-summary h2{grid-row:3}
+.future-chapter.eve-section .future-status{grid-column:1/-1;grid-row:2;justify-self:start;align-self:auto;white-space:normal;max-width:100%;font:.9rem/1.65 var(--body-copy);letter-spacing:0;margin:0 0 10px;padding:6px 11px}
+.future-chapter.eve-section .future-plus{grid-row:3}
+.future-chapter.eve-section .future-status,.future-chapter.eve-section .future-plus{color:#e4b89c}
+.future-chapter.eve-section .future-body.section-wrap{padding:0 48px 90px}
+.future-body-intro{font:1rem/1.9 var(--serif);max-width:760px;margin:0 0 30px}
+.eve-section .future-body-intro{color:#d0d9cc}
+.future-chapter.departure-section{padding:0;background:#f6f2e8;border-top:1px solid #c6d0c1}
+.future-chapter.departure-section .future-summary.section-wrap{padding:48px 48px 42px}
+.future-chapter.departure-section .future-summary h2,.future-chapter.departure-section .future-plus{grid-row:3}
+.future-chapter.departure-section .future-status{grid-column:1/-1;grid-row:2;justify-self:start;align-self:auto;white-space:normal;max-width:100%;font:.9rem/1.65 var(--body-copy);letter-spacing:0;margin:0 0 10px;padding:6px 11px}
+.future-chapter.departure-section .future-deck{grid-row:4;color:#607264}
+.future-chapter.departure-section .future-deck strong{display:inline-block;padding:6px 12px;background:#f6dfb0;border-left:3px solid var(--red);color:var(--ink);font-weight:700}
+.future-chapter.departure-section .future-status,.future-chapter.departure-section .future-plus{color:var(--red)}
+.future-chapter.departure-section .future-body.section-wrap{padding:0 48px 92px}
+.departure-section .future-body-intro{color:#607264}
+.future-chapter>.future-summary:hover .future-plus{background:#ffffff1b}
+.future-chapter.departure-section>.future-summary:hover .future-plus{background:#eee7d7}
+@media(max-width:700px){
+  .future-chapter.eve-section .future-summary.section-wrap,.future-chapter.departure-section .future-summary.section-wrap{padding:31px 20px 30px}
+  .future-chapter>.future-summary{grid-template-columns:minmax(0,1fr) 40px;gap:6px 12px}
+  .future-chapter>.future-summary .section-label{font-size:.65rem;line-height:1.7;margin-bottom:4px}
+  .future-chapter>.future-summary h2{font-size:1.9rem;line-height:1.43}
+  .future-deck{grid-column:1/-1;grid-row:3;font-size:.83rem;line-height:1.8;margin-top:5px}
+  .future-status{grid-column:1/-1;grid-row:4;justify-self:start;align-self:auto;font-size:.67rem;margin-top:12px}
+  .future-plus{grid-column:2;grid-row:2;width:34px;height:34px;font-size:1.35rem}
+  .future-chapter.eve-section .future-body.section-wrap,.future-chapter.departure-section .future-body.section-wrap{padding:0 20px 64px}
+  .future-body-intro{font-size:.9rem;line-height:1.8;margin-bottom:20px}
+}
+
+/* Autumn accents for the departure chapter. Keep the paper, ink and orange palette. */
+#view-before .maple-leaf{display:inline-block;flex:none;width:23px;height:27px;background-color:var(--red);-webkit-mask:url('/images/maple-leaf.svg') center/contain no-repeat;mask:url('/images/maple-leaf.svg') center/contain no-repeat}
+#view-before .cover-doodle{width:72px;height:85px;right:9%;bottom:2%;transform:rotate(13deg)}
+#view-before .cover-doodle path{fill:#f0cd71;stroke:var(--red);stroke-width:1.7}
+#view-before .cover-doodle .leaf-vein{fill:none;stroke-width:1.2}
+#view-before .prep-counter{background:#fcf5df;border-color:#d9c481;box-shadow:6px 7px 0 #ddc879}
+#view-before .counter-sun{width:35px;height:39px;transform:rotate(-16deg)}
+#view-before .progress-track{background:#d8d9c5}
+#view-before .progress-track span{background:linear-gradient(90deg,#e4c565 0%,#c89448 45%,#b85545 100%)}
+#view-before .quest-group{background:#fbf8ed;border-color:#d4caa9}
+#view-before .quest-group[open]{box-shadow:5px 6px 0 #e3d6a8}
+#view-before .quest-mark{border-color:#b8aa78}
+#view-before .quest-mark .quest-leaf{width:16px;height:19px;transform:rotate(-17deg)}
+#view-before .quest-group:nth-child(even) .group-index{color:#a57a2e}
+@media(max-width:700px){
+  #view-before .cover-doodle{width:45px;height:54px;right:5px;bottom:7%}
+  #view-before .prep-counter{box-shadow:5px 5px 0 #ddc879}
+}
+
+/* Four inked leaf seals, one for each kind of departure task. */
+.site-shell .leaf-maple{--seal-ink:#a94f45;--leaf-image:url('/images/maple-leaf.svg')}
+.site-shell .leaf-ginkgo{--seal-ink:#a67b30;--leaf-image:url('/images/ginkgo-leaf.svg')}
+.site-shell .leaf-oak{--seal-ink:#627557;--leaf-image:url('/images/oak-leaf.svg')}
+.site-shell .leaf-cherry{--seal-ink:#b16d62;--leaf-image:url('/images/cherry-leaf.svg')}
+.site-shell .seal-leaf{display:block;flex:none;width:30px;height:36px;background:currentColor;-webkit-mask:var(--leaf-image) center/contain no-repeat;mask:var(--leaf-image) center/contain no-repeat}
+#view-memories .stamp-collection{border-top:1px solid #b9bba9;padding-top:30px;padding-bottom:48px;margin-top:0}
+#view-memories .stamp-collection-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:18px}
+#view-memories .stamp-collection-head .section-label{display:block;margin:0 0 8px}
+#view-memories .stamp-collection h3{font:500 clamp(1.5rem,2.6vw,2.3rem)/1.4 var(--serif);margin:0}
+#view-memories .stamp-collection-head p{max-width:285px;margin:0 0 3px;font: .78rem/1.7 var(--sans);color:#687568}
+#view-memories .stamp-album{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+#view-memories .album-card{position:relative;display:flex;align-items:center;gap:13px;min-height:124px;background:#f9f6e9;border:1px solid #d3c8a6;padding:14px;min-width:0}
+#view-memories .album-card::before{content:'';position:absolute;inset:6px;border:1px dashed #d8cfb5;pointer-events:none}
+#view-memories .album-seal{display:flex;flex:none;flex-direction:column;justify-content:center;align-items:center;width:72px;height:72px;border:2px solid currentColor;border-radius:49% 51% 48% 52%;outline:1px dotted currentColor;outline-offset:-6px;color:var(--seal-ink);transform:rotate(-10deg);opacity:.86;position:relative}
+#view-memories .album-seal .seal-leaf{width:30px;height:35px;margin-top:3px}
+#view-memories .album-seal-word{font:600 .36rem Georgia,serif;letter-spacing:.07em;line-height:1.1;margin-top:1px}
+#view-memories .album-card.is-empty .album-seal{opacity:.23;border-style:dashed;outline:none}
+#view-memories .album-card.is-empty .album-copy small{color:#8a907f}
+#view-memories .album-copy{display:flex;flex-direction:column;min-width:0;position:relative}
+#view-memories .album-copy strong{font:600 1.06rem/1.35 var(--serif);color:var(--ink)}
+#view-memories .album-copy span{font-size:.64rem;color:#6d776a;line-height:1.5;margin-top:3px}
+#view-memories .album-copy small{font-size:.66rem;color:var(--seal-ink);line-height:1.4;margin-top:8px;font-weight:700}
+#view-before .quest-mark{border:1px dashed currentColor;border-radius:50%;background:transparent;color:var(--seal-ink);transform:rotate(-10deg)}
+#view-before .quest-mark .seal-leaf{width:16px;height:20px;opacity:0}
+#view-before .quest-mark.stamped{border:2px solid currentColor;outline:1px dotted currentColor;outline-offset:-5px;background:transparent;box-shadow:none}
+#view-before .quest-mark.stamped .seal-leaf{opacity:.92}
+#view-before .quest-row .quest-text{order:1}
+#view-before .quest-row .quest-mark{order:3}
+#view-before .quest-source{margin-left:6px}
+#view-before .night-card .quest-mark{color:var(--seal-ink)}
+#view-before .departure-stop button.quest-mark{display:grid;place-items:center;color:var(--seal-ink);border:1px dashed currentColor;background:transparent;min-height:44px;padding:0;margin-left:auto}
+#view-before .departure-stop button.quest-mark[aria-pressed='true']{border:2px solid currentColor;outline:1px dotted currentColor;outline-offset:-5px;transform:rotate(-10deg)}
+#view-before .departure-stop button .seal-leaf{width:16px;height:20px}
+@media(max-width:1000px){#view-memories .stamp-album{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  #view-memories .stamp-collection{padding-top:24px;padding-bottom:42px;margin-top:0}
+  #view-memories .stamp-collection-head{display:block;margin-bottom:14px}
+  #view-memories .stamp-collection h3{font-size:1.42rem}
+  #view-memories .stamp-collection-head p{font-size:.73rem;margin-top:8px}
+  #view-memories .stamp-album{gap:8px}
+  #view-memories .album-card{min-height:164px;display:block;padding:12px 13px}
+  #view-memories .album-seal{width:66px;height:66px;margin:1px auto 9px}
+  #view-memories .album-seal .seal-leaf{width:27px;height:32px}
+  #view-memories .album-copy strong{font-size:.97rem}
+  #view-memories .album-copy span{font-size:.61rem}
+  #view-memories .album-copy small{font-size:.62rem;margin-top:4px}
+}
+
+/* Warm, handwritten body copy; magazine headings and UI labels keep their crisp type. */
+.site-view p,
+#view-before .quest-text small,
+#view-before .future-deck,
+#view-memories .memory-photo figcaption{font-family:var(--body-copy)}
+
+/* A small address card for the first-night details needed in arrival forms. */
+#view-before .entry-hotel{margin:1px 6px 12px;padding:0 16px;background:#f0ecdc;border-left:3px solid #b77d58;color:var(--ink)}
+#view-before .entry-hotel-eyebrow{display:block;color:#a06448;font-size:.66rem;font-weight:700;letter-spacing:.06em;line-height:1.5}
+#view-before .entry-hotel strong{display:block;margin-top:8px;font:600 1rem/1.5 var(--serif)}
+#view-before .entry-hotel .fold-note-body>small{display:block;color:#697264;font-size:.71rem;line-height:1.5}
+#view-before .entry-hotel dl{margin:12px 0 8px;font-size:.76rem;line-height:1.65}
+#view-before .entry-hotel dl>div{display:grid;grid-template-columns:35px minmax(0,1fr);gap:8px;padding:5px 0;border-top:1px solid #d9d5c3}
+#view-before .entry-hotel dt{color:#8e624b;font-weight:700}
+#view-before .entry-hotel dd{margin:0;overflow-wrap:anywhere}
+#view-before .entry-hotel a{color:#9b543f;text-decoration:underline;text-underline-offset:3px}
+#view-before .entry-hotel-source{font-size:.72rem}
+#view-before .laundry-note{margin:1px 6px 12px;padding:0 16px;background:#f0ecdc;border:1px solid #d6cbb5;color:var(--ink)}
+#view-before .laundry-note p{margin:0;padding:9px 0;border-top:1px solid #d9d5c3;font-size:.73rem;line-height:1.7;color:#59695b}
+#view-before .laundry-note strong{display:block;color:var(--ink);font-size:.76rem}
+#view-before .laundry-note a{display:inline-block;margin-left:4px;color:#9b543f;text-decoration:underline;text-underline-offset:3px}
+
+/* Compact boarding notes sit inside the flight preparation task. */
+#view-before .flight-board{margin:1px 6px 12px;padding:0 16px;background:#f1ecdf;border:1px solid #d6cbb5;color:var(--ink)}
+#view-before .fold-note-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:9px 0;cursor:pointer;list-style:none;color:#a06448;font-size:.72rem;font-weight:700;letter-spacing:.03em;line-height:1.5}
+#view-before .fold-note-summary::-webkit-details-marker{display:none}
+#view-before .fold-note-summary::marker{content:''}
+#view-before .fold-note-arrow{flex:none;font-size:1rem;line-height:1;transition:transform .2s ease}
+#view-before .fold-note[open] .fold-note-arrow{transform:rotate(45deg)}
+#view-before .fold-note-body{padding:0 0 13px}
+#view-before .fold-note-summary:focus-visible{outline:2px solid #a06448;outline-offset:3px}
+#view-before .flight-ticket{border-top:1px solid #d6cbb5;padding:12px 0 10px}
+#view-before .flight-ticket:first-of-type{margin-top:10px}
+#view-before .flight-ticket-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px 10px;flex-wrap:wrap}
+#view-before .flight-ticket-head span{color:#9c614c;font-size:.69rem;font-weight:700;white-space:nowrap}
+#view-before .flight-ticket-head strong{font-size:.78rem;line-height:1.45}
+#view-before .flight-ticket-route{font:600 1.18rem/1.4 Georgia,var(--serif);letter-spacing:.01em;margin-top:6px;overflow-wrap:anywhere}
+#view-before .flight-ticket-airport{font-size:.73rem;line-height:1.55;color:#566a57;margin-top:3px}
+#view-before .flight-ticket p{font-size:.73rem;line-height:1.7;margin:7px 0 0;color:#5e675b}
+#view-before .flight-board-footer{border-top:1px dashed #c7b99d;padding-top:10px}
+#view-before .flight-board-footer p{font-size:.7rem;line-height:1.65;color:#6e6e60;margin:0 0 8px}
+#view-before .flight-board-links{display:flex;flex-wrap:wrap;gap:5px 12px}
+#view-before .flight-board-links a{font-size:.69rem;line-height:1.6;color:#9b543f;text-decoration:underline;text-underline-offset:3px}

@@ -1,0 +1,12 @@
+{
+  "id": "winter",
+  "name": "冬日旅信",
+  "colors": {
+    "paper": "#F7F9FF",
+    "ink": "#17213B",
+    "accent": "#704053",
+    "highlight": "#CDE2F8"
+  },
+  "headingFont": "sans-serif",
+  "stamp": "雪花"
+}
